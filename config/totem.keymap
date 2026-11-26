@@ -195,10 +195,10 @@
         symbols {
             display-name = "Symbols";
             bindings = <
-       &none     &kp            AT  &kp           HASH  &kp           DLLR  &none           &none      &kp          PRCNT  &kp          CARET  &kp          AMPS  &kp RA(SQT)
-       &kp EXCL  &lhm_ht LGUI LBKT  &lhm_ht LSHFT LBRC  &lhm_ht LCTRL RBRC  &kp RBKT        &kp MINUS  &rhm_ht RCTRL LPAR  &rhm_ht RSHFT RPAR  &rhm_ht RGUI PLUS  &kp STAR
-&none  &none     &kp         GRAVE  &kp          TILDE  &lhm_ht LALT EQUAL  &none           &none      &rhm_ht LALT UNDER  &kp           PIPE  &kp          BSLH  &kp RA(DQT)  &none
-                                    &none               &kp       K_CANCEL  &none           &kp   ESC  &kp            TAB  &kp            DEL
+       &kp EXCL     &kp            AT  &kp           HASH  &kp           DLLR  &kp PRCNT        &kp CARET  &kp            AMPS  &kp           STAR  &kp           LPAR  &kp RPAR
+       &kp RA(DQT)  &lhm_ht LGUI LBKT  &lhm_ht LSHFT LBRC  &lhm_ht LCTRL RBRC  &kp RBKT         &kp UNDER  &rhm_ht RCTRL MINUS  &rhm_ht RSHFT PLUS  &rhm_ht RGUI EQUAL  &kp RA(SQT)
+&none  &none        &none              &kp          GRAVE  &lhm_ht LALT TILDE  &none            &none      &rhm_ht LALT   PIPE  &kp           BSLH  &none               &none        &none
+                                       &none               &kp       K_CANCEL  &none            &kp   ESC  &kp             TAB  &kp            DEL
             >;
         };
 
